@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Shireesha Peramasani
 
-<!--
-**ShireeshaPeramasani/ShireeshaPeramasani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**QA Automation Engineer | SDET**
 
-Here are some ideas to get you started:
+I have 5+ years of combined experience in manual and automated software
+testing, application support, and data validation. My experience includes
+healthcare payer applications at Accenture and workforce management
+application testing at RS Technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- **UI automation** — Java, Selenium WebDriver, Playwright, TestNG, and Page Object Model
+- **API testing** — Postman, REST Assured, REST, and SOAP
+- **Backend validation** — SQL, JDBC, and Oracle
+- **Test execution and diagnostics** — Jenkins, Jira, and Splunk
+
+At Accenture, I developed and maintained 100+ automated UI tests,
+reduced manual regression effort by 40%, and supported 15+ releases.
+
+[Visit my QA portfolio](https://shireeshaperamasani.github.io/)
